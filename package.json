@@ -12,6 +12,7 @@
   "author": "SHADOW NEXUS ULTRA",
   "license": "MIT",
   "dependencies": {
+    "ms": "^2.1.3",
     "baileys": "^7.0.0-rc12",
     "awesome-phonenumber": "^5.9.0",
     "axios": "^1.14.0",
